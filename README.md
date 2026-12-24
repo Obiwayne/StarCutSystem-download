@@ -4,7 +4,7 @@ A free second screen for Star Citizen, for Windows. Run it on a spare monitor, a
 
 ![The Flight page: your ship in the middle, with speed, height, fuel, weapons, power and every switch around it](pictures/flight.webp)
 
-> **[Download the latest version](../../releases/latest)**. It's 0.9.1 alpha, about 425 MB. To hear about new ones, choose Watch at the top of this page, then Custom, then Releases.
+> **[Download the latest version](../../releases/latest)**. It's 0.9.2 alpha, about 425 MB. To hear about new ones, choose Watch at the top of this page, then Custom, then Releases.
 
 This is an early test version (alpha). Some things will break, and the best help you can give is to tell us which.
 
@@ -17,10 +17,13 @@ This is an early test version (alpha). Some things will break, and the best help
 - Looks up mining rocks, picks ship parts and keeps the shopping list.
 - Puts the buttons you choose on your phone or tablet, laid out your way.
 - Listens, if you want it to. Say “Computer, lights off” and it presses that button once, and only if the lights are on.
+- Takes your ship's colour, if you want it to, and your armour's when you're on foot. It's off until you turn it on in Settings, under Look.
 
 | | | |
 |---|---|---|
 | ![The map zoomed in on Hurston, with Lorville picked and the places around it named](pictures/map.webp) | ![Best run: the contract and the trade that pay most, with what each one risks](pictures/cargo.webp) | <img src="pictures/phone.webp" width="230" alt="The Flight page on a phone, with a grid of ship buttons"> |
+
+![One Flight page shown in three ship colours: red, blue and green](pictures/colours.webp)
 
 ## What you need
 
