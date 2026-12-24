@@ -4,7 +4,7 @@ A free second screen for Star Citizen, for Windows. Run it on a spare monitor, a
 
 ![The Flight page: your ship in the middle, with speed, height, fuel, weapons, power and every switch around it](pictures/flight.webp)
 
-> **The first download isn't up yet.** It goes up after one last check in the real game. To hear when it does, choose Watch at the top of this page, then Custom, then Releases.
+> **[Download the latest version](../../releases/latest)**. It's 0.9.1 alpha, about 425 MB. To hear about new ones, choose Watch at the top of this page, then Custom, then Releases.
 
 This is an early test version (alpha). Some things will break, and the best help you can give is to tell us which.
 
@@ -16,6 +16,7 @@ This is an early test version (alpha). Some things will break, and the best help
 - Keeps track of your contracts and reputation, and finds the cargo runs that pay most for your ship.
 - Looks up mining rocks, picks ship parts and keeps the shopping list.
 - Puts the buttons you choose on your phone or tablet, laid out your way.
+- Listens, if you want it to. Say “Computer, lights off” and it presses that button once, and only if the lights are on.
 
 | | | |
 |---|---|---|
@@ -50,7 +51,7 @@ Everyone can read what you post there, so leave out anything private.
 
 ## Your data
 
-StarCut System reads the game's telemetry link, its log and your key bindings, all on your own PC. It doesn't send them to us or anyone else. If you pair a phone or tablet, your PC sends it what the screen shows. Lists of ships, jobs and places come from the Star Citizen Wiki and UEX, and those requests say nothing about you.
+StarCut System reads the game's telemetry link, its log and your key bindings, all on your own PC. It doesn't send them to us or anyone else. If you pair a phone or tablet, your PC sends it what the screen shows. Voice control is off until you switch it on. Then your own PC works out the words, and the sound isn't saved or sent anywhere. Lists of ships, jobs and places come from the Star Citizen Wiki and UEX, and those requests say nothing about you.
 
 For a question about your data, or anything you'd rather not post in public, [send us a private message here](../../security/advisories/new). Only we can read it.
 
