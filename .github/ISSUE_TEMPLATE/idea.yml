@@ -1,0 +1,15 @@
+name: I have an idea
+description: Something StarCut System could do, or do better
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like it to do?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: When would you use it?
+      description: What are you doing in the game when you'd want this?

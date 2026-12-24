@@ -1,0 +1,48 @@
+name: Something went wrong
+description: Tell us what broke in StarCut System
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What went wrong?
+      description: What did you do, and what happened instead of what you expected?
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where were you?
+      options:
+        - In a ship
+        - In a ground vehicle
+        - On foot
+        - In the demo flight, without the game
+        - Setting it up
+    validations:
+      required: true
+  - type: input
+    id: ship
+    attributes:
+      label: Which ship or vehicle?
+      placeholder: Anvil Arrow
+  - type: dropdown
+    id: screen
+    attributes:
+      label: Which screen?
+      multiple: true
+      options:
+        - PC
+        - Phone
+        - Tablet
+  - type: input
+    id: version
+    attributes:
+      label: Which version?
+      description: It's in Settings, under About.
+      placeholder: 0.9.1
+  - type: textarea
+    id: report
+    attributes:
+      label: Problem report
+      description: In StarCut System, open Settings, then About, and choose Save a problem report. Drag the zip from your Desktop into this box. Screenshots help too. Everyone can read what you post here.

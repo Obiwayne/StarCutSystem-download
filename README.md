@@ -1,0 +1,66 @@
+# StarCut System
+
+A free second screen for Star Citizen, for Windows. Run it on a spare monitor, a phone or a tablet.
+
+![The Flight page: your ship in the middle, with speed, height, fuel, weapons, power and every switch around it](pictures/flight.webp)
+
+> **The first download isn't up yet.** It goes up after one last check in the real game. To hear when it does, choose Watch at the top of this page, then Custom, then Releases.
+
+This is an early test version (alpha). Some things will break, and the best help you can give is to tell us which.
+
+## What it does
+
+- Shows your ship's speed, height, fuel, shields, weapons and power, with a button for each system.
+- Follows you when you get out: on foot it shows your health, oxygen and where you are.
+- Maps Stanton, Pyro and Nyx, and plans a route with each jump and fuel stop.
+- Keeps track of your contracts and reputation, and finds the cargo runs that pay most for your ship.
+- Looks up mining rocks, picks ship parts and keeps the shopping list.
+- Puts the buttons you choose on your phone or tablet, laid out your way.
+
+| | | |
+|---|---|---|
+| ![The map zoomed in on Hurston, with Lorville picked and the places around it named](pictures/map.webp) | ![Best run: the contract and the trade that pay most, with what each one risks](pictures/cargo.webp) | <img src="pictures/phone.webp" width="230" alt="The Flight page on a phone, with a grid of ship buttons"> |
+
+## What you need
+
+- Windows 11, or Windows 10 version 2004 or later.
+- About 1 GB of free space while it installs.
+- Star Citizen, to see your own ship. Without the game it flies a demo, so you can look around first.
+
+## Start it
+
+1. Download StarCutSystem-Setup and open it. It goes on your Start menu like any other program.
+2. Windows may say it protected your PC, because the program isn't signed yet. Choose More info, then Run anyway.
+3. Follow the short setup. It shows you how to connect to the game.
+
+If you'd rather not install anything, take the zip instead. Unzip it and open StarCutSystem.exe.
+
+To use a phone or tablet, choose Phone or tablet in the app and scan the code.
+
+## What the ships look like
+
+The pictures on this page are from a new download. The real ships, armour and company logos belong to Cloud Imperium, so they aren't in it, and it looks plainer than our videos. Your ship shows as one of StarCut's own shapes, your pilot wears StarCut's own suit, and companies show their initials. For 14 ships you can add the official models yourself. They're free, and Settings, under Look, shows how.
+
+## Tell us what breaks
+
+1. In StarCut System, open Settings, then About, and choose Save a problem report. It puts a zip on your Desktop with the version, your settings and any crash notes. Your Windows name is taken out.
+2. [Report the problem here](../../issues/new/choose) and drag that zip into the form. You need a free GitHub account.
+
+Everyone can read what you post there, so leave out anything private.
+
+## Your data
+
+StarCut System reads the game's telemetry link, its log and your key bindings, all on your own PC. It doesn't send them to us or anyone else. If you pair a phone or tablet, your PC sends it what the screen shows. Lists of ships, jobs and places come from the Star Citizen Wiki and UEX, and those requests say nothing about you.
+
+For a question about your data, or anything you'd rather not post in public, [send us a private message here](../../security/advisories/new). Only we can read it.
+
+## Good to know
+
+- The link to a phone or tablet isn't encrypted. Use it at home, not on public Wi-Fi.
+- Reputation ranks, route times and fuel are estimates.
+- Menus and most headings come in English, German, French, Spanish and Italian. The rest is in English for now.
+- StarCut System is free, and it stays free.
+
+## Notice
+
+Unofficial fan app. Not endorsed or supported by Cloud Imperium Games or Roberts Space Industries. Star Citizen®, Roberts Space Industries® and Cloud Imperium® are registered trademarks of Cloud Imperium Rights LLC.
