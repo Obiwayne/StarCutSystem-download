@@ -34,8 +34,9 @@ This is an early test version (alpha). Some things will break, and the best help
 ## Start it
 
 1. Download StarCutSystem-Setup and open it. It goes on your Start menu like any other program.
-2. Windows may say it protected your PC, because the program isn't signed yet. Choose More info, then Run anyway.
-3. Follow the short setup. It shows you how to connect to the game.
+2. Edge may say the file isn't commonly downloaded, because it's new. Point at it in the Downloads list, choose the three dots beside it, then Keep. When it asks if you trust it, choose the arrow beside Delete, then Keep anyway.
+3. Windows may say it protected your PC, because the program isn't signed yet. Choose More info, then Run anyway.
+4. Follow the short setup. It shows you how to connect to the game.
 
 If you'd rather not install anything, take the zip instead. Unzip it and open StarCutSystem.exe.
 
