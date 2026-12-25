@@ -2,16 +2,17 @@
 
 A free second screen for Star Citizen, for Windows. Run it on a spare monitor, a phone or a tablet.
 
-![The Flight page: your ship in the middle, with speed, height, fuel, weapons, power and every switch around it](pictures/flight.webp)
+![The Flight page: the view ahead in the middle, with a landing spot ringed and named, and speed, height, fuel, weapons, power and every switch around it](pictures/flight.webp)
 
-> **[Download the latest version](../../releases/latest)**. It's 0.9.2 alpha, about 425 MB. To hear about new ones, choose Watch at the top of this page, then Custom, then Releases.
+> **[Download the latest version](../../releases/latest)**. It's 0.9.3 alpha, about 425 MB. To hear about new ones, choose Watch at the top of this page, then Custom, then Releases.
 
 This is an early test version (alpha). Some things will break, and the best help you can give is to tell us which.
 
 ## What it does
 
-- Shows your ship's speed, height, fuel, shields, weapons and power, with a button for each system.
-- Follows you when you get out: on foot it shows your health, oxygen and where you are.
+- Shows what's ahead of your ship: the ground, the stars, or the tunnel in a jump. The frame round it is your shields and hull, so you can tell which side was hit.
+- Puts your speed, height, fuel, weapons and power around that view, with a button for each system.
+- Follows you when you get out: on foot, rings show your health, oxygen, water and food, next to where you are and your tools.
 - Maps Stanton, Pyro and Nyx, and plans a route with each jump and fuel stop.
 - Keeps track of your contracts and reputation, and finds the cargo runs that pay most for your ship.
 - Looks up mining rocks, picks ship parts and keeps the shopping list.
@@ -19,11 +20,14 @@ This is an early test version (alpha). Some things will break, and the best help
 - Listens, if you want it to. Say “Computer, lights off” and it presses that button once, and only if the lights are on.
 - Takes your ship's colour, if you want it to, and your armour's when you're on foot. It's off until you turn it on in Settings, under Look.
 
-| | | |
-|---|---|---|
-| ![The map zoomed in on Hurston, with Lorville picked and the places around it named](pictures/map.webp) | ![Best run: the contract and the trade that pay most, with what each one risks](pictures/cargo.webp) | <img src="pictures/phone.webp" width="230" alt="The Flight page on a phone, with a grid of ship buttons"> |
+<p>
+<img src="pictures/on-foot.webp" width="49%" alt="The On foot page: rings for health, oxygen, water and food around your heartbeat, with where you are and your tools beside them">
+<img src="pictures/map.webp" width="49%" alt="The map zoomed in on Hurston, with Lorville picked and the places around it named">
+<img src="pictures/cargo.webp" width="49%" alt="Best run: the contract and the trade that pay most, with what each one risks">
+<img src="pictures/phones.webp" width="49%" alt="Three pages on a phone: Flight with its ship buttons, On foot with your health, and the map">
+</p>
 
-![One Flight page shown in three ship colours: red, blue and green](pictures/colours.webp)
+![One Flight page in three ship colours, red, blue and green, during a quantum jump](pictures/colours.webp)
 
 ## What you need
 
@@ -42,9 +46,11 @@ If you'd rather not install anything, take the zip instead. Unzip it and open St
 
 To use a phone or tablet, choose Phone or tablet in the app and scan the code.
 
-## What the ships look like
+## Your ship and character
 
-The pictures on this page are from a new download. The real ships, armour and company logos belong to Cloud Imperium, so they aren't in it, and it looks plainer than our videos. Your ship shows as one of StarCut's own shapes, your pilot wears StarCut's own suit, and companies show their initials. For 14 ships you can add the official models yourself. They're free, and Settings, under Look, shows how.
+The pictures on this page are from a new download, playing its demo flight. StarCut shows the view from your seat, so your ship and character aren't on the screen. To see them, tick Show my ship and character in Settings, under Look.
+
+The real ships, armour and company logos belong to Cloud Imperium, so they aren't in the download, and it looks plainer than our videos. Your ship is one of StarCut's own shapes, your character wears StarCut's own suit, and companies show their initials. For 14 ships you can add the official models yourself. They're free, and Settings, under Look, shows how.
 
 ## Tell us what breaks
 
@@ -55,13 +61,14 @@ Everyone can read what you post there, so leave out anything private.
 
 ## Your data
 
-StarCut System reads the game's telemetry link, its log and your key bindings, all on your own PC. It doesn't send them to us or anyone else. If you pair a phone or tablet, your PC sends it what the screen shows. Voice control is off until you switch it on. Then your own PC works out the words, and the sound isn't saved or sent anywhere. Lists of ships, jobs and places come from the Star Citizen Wiki and UEX, and those requests say nothing about you.
+StarCut System reads the game's telemetry link, its log and your key bindings, all on your own PC. It doesn't send them to us or anyone else. If you pair a phone or tablet, your PC sends it what the screen shows. Voice control is off until you switch it on. Then your own PC works out the words, and the sound isn't saved or sent anywhere. Lists of ships, guns, jobs and places come from the Star Citizen Wiki and UEX, and those requests say nothing about you.
 
 For a question about your data, or anything you'd rather not post in public, [send us a private message here](../../security/advisories/new). Only we can read it.
 
 ## Good to know
 
 - The link to a phone or tablet isn't encrypted. Use it at home, not on public Wi-Fi.
+- The view ahead only draws ground you've already flown over, so keep looking out of the window.
 - Reputation ranks, route times and fuel are estimates.
 - Menus and most headings come in English, German, French, Spanish and Italian. The rest is in English for now.
 - StarCut System is free, and it stays free.
