@@ -4,7 +4,7 @@ A free second screen for Star Citizen, for Windows. Run it on a spare monitor, a
 
 ![The Flight page: the view ahead in the middle, with a landing spot ringed and named, and speed, height, fuel, weapons, power and every switch around it](pictures/flight.webp)
 
-> **[Download the latest version](../../releases/latest)**. It's 0.9.3 alpha, about 425 MB. To hear about new ones, choose Watch at the top of this page, then Custom, then Releases.
+> **[Download the latest version](../../releases/latest)**. It's 0.9.4 alpha, about 425 MB. To hear about new ones, choose Watch at the top of this page, then Custom, then Releases.
 
 This is an early test version (alpha). Some things will break, and the best help you can give is to tell us which.
 
@@ -17,7 +17,7 @@ This is an early test version (alpha). Some things will break, and the best help
 - Keeps track of your contracts and reputation, and finds the cargo runs that pay most for your ship.
 - Looks up mining rocks, picks ship parts and keeps the shopping list.
 - Puts the buttons you choose on your phone or tablet, laid out your way.
-- Listens, if you want it to. Say “Computer, lights off” and it presses that button once, and only if the lights are on.
+- Listens, if you want it to. Say “Computer, lights off” and it presses that button once, and only if the lights are on. You can also move round the app and [plan a route by voice](#use-it-by-voice).
 - Takes your ship's colour, if you want it to, and your armour's when you're on foot. It's off until you turn it on in Settings, under Look.
 
 <p>
@@ -45,6 +45,21 @@ This is an early test version (alpha). Some things will break, and the best help
 If you'd rather not install anything, take the zip instead. Unzip it and open StarCutSystem.exe.
 
 To use a phone or tablet, choose Phone or tablet in the app and scan the code.
+
+## Use it by voice
+
+![The map after saying “set a route from Orison to Lorville”: the route drawn from Crusader to Hurston, with each jump and how long it takes](pictures/voice.webp)
+
+Voice control is off to start with. Open Settings, then Voice, tick Listen to my commands, and choose Hands free under How it listens. Then try these:
+
+- “Computer, Cockpit” takes you to that tab. So do “Telemetry”, “Map”, “Jobs”, “Upgrades” and “Setup”.
+- In the Cockpit, “change flight path” swaps the two views, “actions” shows your buttons and “map” shows the map.
+- “Computer, set a route from Orison to Lorville” plans it on StarCut's own map. The game doesn't let apps set its marker.
+- “Computer, landing gear down” presses that button in the game.
+
+Once you've asked for something in the app, you have about 8 seconds to ask for the next thing without “Computer”. Buttons in the game always need it. Settings, under Voice, lists everything you can say.
+
+Moving round the app and routes are new, and so far we've only tested them with computer-made voices. Of 528 ways to ask for a route, 491 were right and none were wrong, and it asked about the rest. Please tell us how it hears you.
 
 ## Your ship and character
 
