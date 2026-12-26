@@ -4,7 +4,7 @@ A free second screen for Star Citizen, for Windows. Run it on a spare monitor, a
 
 ![The Flight page: the view ahead in the middle, with a landing spot ringed and named, and speed, height, fuel, weapons, power and every switch around it](pictures/flight.webp)
 
-> **[Download the latest version](../../releases/latest)**. It's 0.9.4 alpha, about 425 MB. To hear about new ones, choose Watch at the top of this page, then Custom, then Releases.
+> **[Download the latest version](../../releases/latest)**. It's 0.9.5 alpha, about 425 MB. To hear about new ones, choose Watch at the top of this page, then Custom, then Releases.
 
 This is an early test version (alpha). Some things will break, and the best help you can give is to tell us which.
 
@@ -14,6 +14,7 @@ This is an early test version (alpha). Some things will break, and the best help
 - Puts your speed, height, fuel, weapons and power around that view, with a button for each system.
 - Follows you when you get out: on foot, rings show your health, oxygen, water and food, next to where you are and your tools.
 - Maps Stanton, Pyro and Nyx, and plans a route with each jump and fuel stop.
+- Draws the ground you fly over on a planet or moon. Mark good spots, and let it [guide you back to them, or to a cave](#map-the-ground).
 - Keeps track of your contracts and reputation, and finds the cargo runs that pay most for your ship.
 - Looks up mining rocks, picks ship parts and keeps the shopping list.
 - Puts the buttons you choose on your phone or tablet, laid out your way.
@@ -24,7 +25,7 @@ This is an early test version (alpha). Some things will break, and the best help
 <img src="pictures/on-foot.webp" width="49%" alt="The On foot page: rings for health, oxygen, water and food around your heartbeat, with where you are and your tools beside them">
 <img src="pictures/map.webp" width="49%" alt="The map zoomed in on Hurston, with Lorville picked and the places around it named">
 <img src="pictures/cargo.webp" width="49%" alt="Best run: the contract and the trade that pay most, with what each one risks">
-<img src="pictures/phones.webp" width="49%" alt="Three pages on a phone: Flight with its ship buttons, On foot with your health, and the map">
+<img src="pictures/phones.webp" width="49%" alt="Three pages on a phone: Flight with its ship buttons, On foot with your health, and the Planet map">
 </p>
 
 ![One Flight page in three ship colours, red, blue and green, during a quantum jump](pictures/colours.webp)
@@ -46,6 +47,20 @@ If you'd rather not install anything, take the zip instead. Unzip it and open St
 
 To use a phone or tablet, choose Phone or tablet in the app and scan the code.
 
+## Map the ground
+
+![The Planet map: height lines and shading for the ground flown over on Daymar, a ship being guided to a mining spot, and the nearest caves listed beside it](pictures/planet-map.webp)
+
+Open Map, then Planet map. As you fly low over a planet or moon, StarCut draws the ground under you with height lines and a numbered grid. The globe shows how much of that world you've covered.
+
+1. Sitting in your ship, press Enter, type `/showlocation` and press Enter. That copies where you are.
+2. In StarCut, press Read my position.
+3. Fly low, under about 350 metres. Read your position again now and then, because its idea of where you are slowly drifts.
+
+Press anywhere on the map to add a marker, then Guide me there to be pointed to it. Caves work the same way: choose Caves for the nearest ones. StarCut knows 779 of them, on 21 planets and moons in Stanton and Pyro. Players found them and wrote them down, the last on 25 October 2026, so some may have moved since.
+
+This part is brand new. So far we've only tested it with pretend flights, not in the game, so please tell us how far out it is.
+
 ## Use it by voice
 
 ![The map after saying “set a route from Orison to Lorville”: the route drawn from Crusader to Hurston, with each jump and how long it takes](pictures/voice.webp)
@@ -55,6 +70,7 @@ Voice control is off to start with. Open Settings, then Voice, tick Listen to my
 - “Computer, Cockpit” takes you to that tab. So do “Telemetry”, “Map”, “Jobs”, “Upgrades” and “Setup”.
 - In the Cockpit, “change flight path” swaps the two views, “actions” shows your buttons and “map” shows the map.
 - “Computer, set a route from Orison to Lorville” plans it on StarCut's own map. The game doesn't let apps set its marker.
+- “Computer, nearest cave” points you to one, once it knows where you are.
 - “Computer, landing gear down” presses that button in the game.
 
 Once you've asked for something in the app, you have about 8 seconds to ask for the next thing without “Computer”. Buttons in the game always need it. Settings, under Voice, lists everything you can say.
@@ -76,7 +92,9 @@ Everyone can read what you post there, so leave out anything private.
 
 ## Your data
 
-StarCut System reads the game's telemetry link, its log and your key bindings, all on your own PC. It doesn't send them to us or anyone else. If you pair a phone or tablet, your PC sends it what the screen shows. Voice control is off until you switch it on. Then your own PC works out the words, and the sound isn't saved or sent anywhere. Lists of ships, guns, jobs and places come from the Star Citizen Wiki and UEX, and those requests say nothing about you.
+StarCut System reads the game's telemetry link, its log and your key bindings, all on your own PC. It doesn't send them to us or anyone else. If you pair a phone or tablet, your PC sends it what the screen shows. Voice control is off until you switch it on. Then your own PC works out the words, and the sound isn't saved or sent anywhere. Lists of ships, guns, jobs and places come from the Star Citizen Wiki and UEX, and the caves from Citizen-Navigator on GitHub. Those requests say nothing about you.
+
+Read my position looks on your clipboard for the line the game copies, and takes nothing else. It only looks when you ask, unless you tick Read it by itself when I type it.
 
 For a question about your data, or anything you'd rather not post in public, [send us a private message here](../../security/advisories/new). Only we can read it.
 
