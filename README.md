@@ -2,17 +2,18 @@
 
 A free second screen for Star Citizen, for Windows. Run it on a spare monitor, a phone or a tablet.
 
-![The Flight page: the view ahead in the middle, with a landing spot ringed and named, and speed, height, fuel, weapons, power and every switch around it](pictures/flight.webp)
+![The Flight page: StarCut's own ship climbing in the middle, with its shields and hull as the frame, and speed, height, fuel, weapons, power and every switch around it](pictures/flight.webp)
 
-> **[Download the latest version](../../releases/latest)**. It's 0.9.5 alpha, about 425 MB. To hear about new ones, choose Watch at the top of this page, then Custom, then Releases.
+> **[Download the latest version](../../releases/latest)**. It's 0.9.6 alpha, about 425 MB. To hear about new ones, choose Watch at the top of this page, then Custom, then Releases.
 
 This is an early test version (alpha). Some things will break, and the best help you can give is to tell us which.
 
 ## What it does
 
-- Shows what's ahead of your ship: the ground, the stars, or the tunnel in a jump. The frame round it is your shields and hull, so you can tell which side was hit.
-- Puts your speed, height, fuel, weapons and power around that view, with a button for each system.
-- Follows you when you get out: on foot, rings show your health, oxygen, water and food, next to where you are and your tools.
+- Shows a glowing ship in the middle that banks and climbs the way you fly. The frame round it is your shields and hull, so you can tell which side was hit.
+- Puts your speed, height, fuel, weapons and power around it, with a button for each system.
+- Follows you when you get out. On foot you're a skeleton made of light, with your heart beating inside and your oxygen, water and food beside it. In a land vehicle you get a car, and on a hover bike the skeleton rides.
+- Lets you [pick how you're shown](#your-ship-and-character), separately for on foot, in a ship and in a vehicle.
 - Maps Stanton, Pyro and Nyx, and plans a route with each jump and fuel stop.
 - Draws the ground you fly over on a planet or moon. Mark good spots, and let it [guide you back to them, or to a cave](#map-the-ground).
 - Keeps track of your contracts and reputation, and finds the cargo runs that pay most for your ship.
@@ -22,10 +23,12 @@ This is an early test version (alpha). Some things will break, and the best help
 - Takes your ship's colour, if you want it to, and your armour's when you're on foot. It's off until you turn it on in Settings, under Look.
 
 <p>
-<img src="pictures/on-foot.webp" width="49%" alt="The On foot page: rings for health, oxygen, water and food around your heartbeat, with where you are and your tools beside them">
+<img src="pictures/on-foot.webp" width="49%" alt="The On foot page: a glowing skeleton with its heart lit, and a line from each reading to the part of the body it belongs to">
+<img src="pictures/ground.webp" width="49%" alt="The Ground page: the skeleton riding a hover bike, with speed, compass, shields and hull round it">
 <img src="pictures/map.webp" width="49%" alt="The map zoomed in on Hurston, with Lorville picked and the places around it named">
 <img src="pictures/cargo.webp" width="49%" alt="Best run: the contract and the trade that pay most, with what each one risks">
-<img src="pictures/phones.webp" width="49%" alt="Three pages on a phone: Flight with its ship buttons, On foot with your health, and the Planet map">
+<img src="pictures/phones.webp" width="49%" alt="Three pages on a phone: Flight with its ship buttons, On foot with the skeleton and your readings, and the Planet map">
+<img src="pictures/looks.webp" width="49%" alt="Settings, Look: a picture of every way to be shown on foot, in a ship and in a vehicle">
 </p>
 
 ![One Flight page in three ship colours, red, blue and green, during a quantum jump](pictures/colours.webp)
@@ -68,7 +71,7 @@ This part is brand new. So far we've only tested it with pretend flights, not in
 Voice control is off to start with. Open Settings, then Voice, tick Listen to my commands, and choose Hands free under How it listens. Then try these:
 
 - “Computer, Cockpit” takes you to that tab. So do “Telemetry”, “Map”, “Jobs”, “Upgrades” and “Setup”.
-- In the Cockpit, “change flight path” swaps the two views, “actions” shows your buttons and “map” shows the map.
+- In the Cockpit, “change view” goes to the next view. “Spacecraft”, “pilot's view” and “flight path” pick one, “actions” shows your buttons and “map” shows the map.
 - “Computer, set a route from Orison to Lorville” plans it on StarCut's own map. The game doesn't let apps set its marker.
 - “Computer, nearest cave” points you to one, once it knows where you are.
 - “Computer, landing gear down” presses that button in the game.
@@ -79,9 +82,15 @@ Moving round the app and routes are new, and so far we've only tested them with 
 
 ## Your ship and character
 
-The pictures on this page are from a new download, playing its demo flight. StarCut shows the view from your seat, so your ship and character aren't on the screen. To see them, tick Show my ship and character in Settings, under Look.
+The skeleton, spacecraft, car and hover bike are StarCut's own. We drew them from scratch, so nothing in them comes from the game. The one spacecraft stands for every ship, with your ship's real name underneath.
 
-The real ships, armour and company logos belong to Cloud Imperium, so they aren't in the download, and it looks plainer than our videos. Your ship is one of StarCut's own shapes, your character wears StarCut's own suit, and companies show their initials. For 14 ships you can add the official models yourself. They're free, and Settings, under Look, shows how.
+To pick something else, open Settings, then Look. On foot you can have the skeleton, its outline, or rings round your heartbeat. In a ship or a vehicle you can have the shape, the view from your seat, or the path you've taken. The button under the view changes it too. A phone or tablet follows the PC until you pick one on it.
+
+When you drive, the game only tells StarCut which seat you're in. So a land vehicle has no speed, height or damage on the screen, and the car stands still. We worked that out from recordings of an Ursa and a Storm. Nobody has tried a hover bike yet, so please tell us if yours shows the wrong thing.
+
+The real ships, armour and company logos belong to Cloud Imperium, so they aren't in the download, and companies show their initials. For 14 ships you can add the official models yourself. They're free, and Settings, under Look, shows how.
+
+The pictures on this page are from a new download, playing its demo flight.
 
 ## Tell us what breaks
 
@@ -101,7 +110,7 @@ For a question about your data, or anything you'd rather not post in public, [se
 ## Good to know
 
 - The link to a phone or tablet isn't encrypted. Use it at home, not on public Wi-Fi.
-- The view ahead only draws ground you've already flown over, so keep looking out of the window.
+- StarCut only draws ground you've already flown over, so keep looking out of the window.
 - Reputation ranks, route times and fuel are estimates.
 - Menus and most headings come in English, German, French, Spanish and Italian. The rest is in English for now.
 - StarCut System is free, and it stays free.

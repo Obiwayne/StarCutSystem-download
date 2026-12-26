@@ -40,7 +40,7 @@ body:
     attributes:
       label: Which version?
       description: It's in Settings, under About.
-      placeholder: 0.9.5
+      placeholder: 0.9.6
   - type: textarea
     id: report
     attributes:
