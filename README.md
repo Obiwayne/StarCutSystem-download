@@ -4,7 +4,7 @@ A free second screen for Star Citizen, for Windows. Run it on a spare monitor, a
 
 ![The Flight page: StarCut's own ship climbing in the middle, with its shields and hull as the frame, and speed, height, fuel, weapons, power and every switch around it](pictures/flight.webp)
 
-> **[Download the latest version](../../releases/latest)**. It's 0.9.6 alpha, about 425 MB. To hear about new ones, choose Watch at the top of this page, then Custom, then Releases.
+> **[Download the latest version](../../releases/latest)**. It's 0.9.7 alpha, about 425 MB. To hear about new ones, choose Watch at the top of this page, then Custom, then Releases.
 
 This is an early test version (alpha). Some things will break, and the best help you can give is to tell us which.
 
@@ -73,7 +73,7 @@ Voice control is off to start with. Open Settings, then Voice, tick Listen to my
 - “Computer, Cockpit” takes you to that tab. So do “Telemetry”, “Map”, “Jobs”, “Upgrades” and “Setup”.
 - In the Cockpit, “change view” goes to the next view. “Spacecraft”, “pilot's view” and “flight path” pick one, “actions” shows your buttons and “map” shows the map.
 - “Computer, set a route from Orison to Lorville” plans it on StarCut's own map. The game doesn't let apps set its marker.
-- “Computer, nearest cave” points you to one, once it knows where you are.
+- “Computer, nearest cave” points you to one, and says how far it is and which way, once it knows where you are.
 - “Computer, landing gear down” presses that button in the game.
 
 Once you've asked for something in the app, you have about 8 seconds to ask for the next thing without “Computer”. Buttons in the game always need it. Settings, under Voice, lists everything you can say.
