@@ -41,6 +41,8 @@ This is an early test version (alpha). Some things will break, and the best help
 
 ## Start it
 
+**[Watch the setup guide](https://youtu.be/En033YcNTls)** on YouTube (5 minutes). It goes through these steps, then shows how to turn on telemetry in Star Citizen so StarCut can read your ship.
+
 1. Download StarCutSystem-Setup and open it. It goes on your Start menu like any other program.
 2. Edge may say the file isn't commonly downloaded, because it's new. Point at it in the Downloads list, choose the three dots beside it, then Keep. When it asks if you trust it, choose the arrow beside Delete, then Keep anyway.
 3. Windows may say it protected your PC, because the program isn't signed yet. Choose More info, then Run anyway.
