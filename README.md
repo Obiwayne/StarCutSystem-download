@@ -4,7 +4,7 @@ A free second screen for Star Citizen, for Windows. Run it on a spare monitor, a
 
 ![The Flight page: StarCut System's own ship climbing in the middle, with its shields and hull as the frame, and speed, height, fuel, weapons, power and every switch around it](pictures/flight.webp)
 
-> **[Download the latest version](../../releases/latest)**. It's 1.0 alpha, about 427 MB. To hear about new ones, choose Watch at the top of this page, then Custom, then Releases.
+> **[Download the latest version](../../releases/latest)**. It's 1.0.1 alpha, about 427 MB. To hear about new ones, choose Watch at the top of this page, then Custom, then Releases.
 
 This is an early test version (alpha). Some things will break, and the best help you can give is to tell us which.
 
@@ -128,7 +128,8 @@ Voice control is off to start with. Open Settings, then Voice, tick Listen to my
 - “Computer, nearest cave” points you to one, and says how far it is and which way, once it knows where you are.
 - “Computer, turn on hangar tracking” shows [the way in to your hangar](#the-way-in-to-your-hangar).
 - “Computer, landing gear down” presses that button in the game.
-- In a fight, “Computer, full power to shields” presses the game's own key for it. It works for weapons, engines and thrusters too, and so do “more power to” and “less power to”. “Engine management normal” evens it all out again.
+- “Computer, systems check” goes through the whole ship, “damage report” gives you only what's hurt, and “weapons check” counts your guns and decoys. The game doesn't tell apps how many missiles are left, or which part of a system is damaged.
+- In a fight, “Computer, full power to shields” [holds your own key for it](#full-power-by-voice), once you've turned that on.
 
 While it listens, there's a soft light round the edge of the game: lilac while it waits for you, teal while you speak, and green when it's done. When it only half hears you, it asks “Did you say Telemetry?” and waits for your yes or no. It often misses a whispered “Computer”.
 
@@ -137,6 +138,20 @@ Once you've asked for something in the app, you have about 8 seconds to ask for 
 Settings, under Voice, lists everything you can say. Press one to add your own words for it, typed or spoken. If you say them, they can be in any language. A bar there shows that your microphone is working, and Show the words it heard writes out what StarCut System made of you.
 
 We've used voice in the game ourselves, and tested the routes with computer-made voices. Of 528 ways to ask for a route, 491 were right and none were wrong, and it asked about the rest. Please tell us how it hears you.
+
+### Full power by voice
+
+The game doesn't let an app share out your ship's power. So StarCut System can press your own keys for it instead. It's off until you turn it on: open Settings, then Voice, and tick Hold my power keys for me.
+
+- “Computer, full power to shields” taps F8, which evens the power out, then holds F7 until the shields are full. Weapons are F5 and engines are F6. If you've changed those keys in the game, it uses yours.
+- “More power to weapons” and “less power to weapons” are one step each.
+- “Engine management normal” evens it all out again.
+
+It only presses the power keys, only after you've said so, and only while you're in a ship with the game in front. It isn't part of the game's link for apps, and we've found nothing from Cloud Imperium that says whether it's allowed, so it's up to you.
+
+### How the voice looks
+
+She can show as a hologram while she talks and listens, in the app or over the game. Pick the face, points of light, an orb, a sound wave or a star in Settings, under Voice. In Arrange over the game, right-click her to change it there.
 
 ## Your ship and character
 
