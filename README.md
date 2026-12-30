@@ -2,9 +2,9 @@
 
 A free second screen for Star Citizen, for Windows. Run it on a spare monitor, a phone or a tablet.
 
-![The Flight page: StarCut's own ship climbing in the middle, with its shields and hull as the frame, and speed, height, fuel, weapons, power and every switch around it](pictures/flight.webp)
+![The Flight page: StarCut System's own ship climbing in the middle, with its shields and hull as the frame, and speed, height, fuel, weapons, power and every switch around it](pictures/flight.webp)
 
-> **[Download the latest version](../../releases/latest)**. It's 0.9.8 alpha, about 425 MB. To hear about new ones, choose Watch at the top of this page, then Custom, then Releases.
+> **[Download the latest version](../../releases/latest)**. It's 1.0 alpha, about 427 MB. To hear about new ones, choose Watch at the top of this page, then Custom, then Releases.
 
 This is an early test version (alpha). Some things will break, and the best help you can give is to tell us which.
 
@@ -15,11 +15,13 @@ This is an early test version (alpha). Some things will break, and the best help
 - Follows you when you get out. On foot you're a skeleton made of light, with your heart beating inside and your oxygen, water and food beside it. In a land vehicle you get a car, and on a hover bike the skeleton rides.
 - Lets you [pick how you're shown](#your-ship-and-character), separately for on foot, in a ship and in a vehicle.
 - Maps Stanton, Pyro and Nyx, and plans a route with each jump and fuel stop.
+- Lies over the game, if you want it to. [Put readings, a map or the hologram in your cockpit](#over-the-game), and [follow a path of frames in to your hangar](#the-way-in-to-your-hangar).
 - Draws the ground you fly over on a planet or moon. Mark good spots, and let it [guide you back to them, or to a cave](#map-the-ground).
 - Keeps track of your contracts and reputation, and finds the cargo runs that pay most for your ship.
 - Looks up mining rocks, picks ship parts, guns and missiles, and keeps the shopping list.
 - Puts the buttons and readings you choose on your phone or tablet. [Drag them there from your PC](#phones-and-tablets) and watch the phone change while you do.
 - Listens, if you want it to. Say “Computer, lights off” and it presses that button once, and only if the lights are on. You can also move round the app and [plan a route by voice](#use-it-by-voice).
+- Plays sounds of your own for its alerts. In Settings, under Alerts, open Each alert and add an MP3 or a WAV.
 - Takes your ship's colour, if you want it to, and your armour's when you're on foot. It's off until you turn it on in Settings, under Look.
 
 <p>
@@ -41,7 +43,7 @@ This is an early test version (alpha). Some things will break, and the best help
 
 ## Start it
 
-**[Watch the setup guide](https://youtu.be/En033YcNTls)** on YouTube (5 minutes). It goes through these steps, then shows how to turn on telemetry in Star Citizen so StarCut can read your ship.
+**[Watch the setup guide](https://youtu.be/En033YcNTls)** on YouTube (5 minutes). It goes through these steps, then shows how to turn on telemetry in Star Citizen so StarCut System can read your ship.
 
 1. Download StarCutSystem-Setup and open it. It goes on your Start menu like any other program.
 2. Edge may say the file isn't commonly downloaded, because it's new. Point at it in the Downloads list, choose the three dots beside it, then Keep. When it asks if you trust it, choose the arrow beside Delete, then Keep anyway.
@@ -50,35 +52,67 @@ This is an early test version (alpha). Some things will break, and the best help
 
 If you'd rather not install anything, take the zip instead. Unzip it and open StarCutSystem.exe.
 
+## Over the game
+
+![Over the game: a planet map, readings and the hologram leaning in the cockpit, and a path of frames to a hangar inside a line round the glass](pictures/over.webp)
+
+StarCut System can put your readings, a map or the hologram on top of Star Citizen, as if they were part of your cockpit. They're see-through, and every click and key still goes to the game. The game has to be in Borderless Window or a window.
+
+1. Open Setup, then Over the game, and add what you want.
+2. Choose Arrange over the game and drag things to where you want them. Press Esc to go back to playing.
+3. Right-click a thing to change how solid it is, its colour and how it leans. Lean it, and it looks set in the glass.
+
+Each ship can have its own set, and so can on foot. They change over by themselves as you get in and out. Everything fades while you hold Z to look round, and comes back when you let go. Hide them from recordings and streams keeps them out of your videos.
+
+## The way in to your hangar
+
+StarCut System can draw a path of frames to fly through, from where you are to your hangar's door.
+
+1. Open Setup, then Over the game, then Landing guide, and tick Show me the way in. Or say “Computer, turn on hangar tracking”.
+2. Ask ATC for a hangar, as you always do.
+3. Turn until the marker the game puts on it is on your screen. The path starts by itself. While the hangar is still off to one side, arrows show which way to turn.
+
+At a city, the frames go amber when it's time to slow down, and red when you're coming in far too fast for your ship. Near the hangar they fade out, because by then you can see it.
+
+**It isn't perfect yet. We'd call it about 85% there.** It has led us into hangars at Area 18 and at Baijini Point, so please tell us how it goes anywhere else.
+
+- It can't see hills, stations or other ships in the way, so keep looking out of the window.
+- At a space station the game sends no height. So the frames lead straight to the marker, with no distance and no colours, and not round to the front of the door. To get those too, press `~` in the game, type `r_DisplayInfo 2` and press Enter, each time you start it.
+- It looks at your screen a few times a second. The frames can sit a little to one side, lag in a quick turn, and jump about in a very steep dive.
+- It's for hangars. A landing pad is open, so you can just land on it.
+
 ## Phones and tablets
 
 ![Arrange in the Cockpit: two phones and a tablet beside the PC's own view, each with its number and its own screen](pictures/arrange.webp)
 
-1. Put your phone on the same network as your PC. In StarCut, choose Phone or tablet, turn it on and scan the code with your phone's camera.
+1. Put your phone on the same network as your PC. In StarCut System, choose Phone or tablet, turn it on and scan the code with your phone's camera.
 2. In the Cockpit, choose Arrange. Your phones and tablets show beside the PC's view.
 3. Drag a section onto one. It changes on the phone while you drag.
+
+The search box finds anything you can add. Each phone or tablet can be Portrait or Landscape, and Hide the desktop view leaves only your devices to work on. Press a page's name twice to change it.
+
+No phone to hand? Build one to scan later makes a screen with a code of its own. Scan it when you have the phone, and its screen is there.
 
 Each device has a number, so you can tell two the same apart. Show numbers puts it up big on all of them.
 
 Close your phone and its screen is still there when you open it again. If it's ever lost, press the small square button beside that phone in Arrange. That's the phone's own code. Save the picture and scan it as often as you like. Keep it to yourself, because anyone on your network who has it can get in. If somebody does, choose Make a new code. That puts out whoever used the old one, your phone too, so scan the new one with it. If your PC gets a new address on your network, you'll need a new picture.
 
-This part is new, and so far we've only tried it with pretend phones and tablets. Please tell us how it goes on yours.
+Pairing works on real Android phones. We've only tried the rest with pretend phones and tablets, so please tell us how it goes on yours.
 
 ## Map the ground
 
 ![The Planet map: height lines and shading for the ground flown over on Daymar, a ship being guided to a mining spot, and the nearest caves listed beside it](pictures/planet-map.webp)
 
-Open Map, then Planet map. As you fly low over a planet or moon, StarCut draws the ground under you with height lines and a numbered grid. The globe shows how much of that world you've covered.
+Open Map, then Planet map. As you fly low over a planet or moon, StarCut System draws the ground under you with height lines and a numbered grid. The globe shows how much of that world you've covered.
 
-1. Sitting in your ship, press Enter, type `/showlocation` and press Enter. That copies where you are.
-2. In StarCut, press Read my position.
-3. Fly low, under about 450 metres. Read your position again now and then, because its idea of where you are slowly drifts.
+1. Sitting in your ship, press Enter, type `/showlocation` and press Enter. The map reads your position by itself, with no button to press.
+2. Fly low, under about 450 metres. Type it again now and then, because the map's idea of where you are slowly drifts.
 
-Press anywhere on the map to add a marker, then Guide me there to be pointed to it. Caves work the same way: choose Caves for the nearest ones. StarCut knows 779 of them, on 21 planets and moons in Stanton and Pyro. Players found them and wrote them down, the last on 25 October 2026, so some may have moved since.
+Press anywhere on the map to add a marker, then Guide me there to be pointed to it. “Computer, mark my location on map” marks the spot you're on, from any screen. Caves work the same way: choose Caves for the nearest ones. StarCut System knows 779 of them, on 21 planets and moons in Stanton and Pyro. Players found them and wrote them down, the last on 25 October 2026, so some may have moved since.
 
 Scan fills in the ground beside where you've been, and finds what's marked within 5 km. What it fills in is a guess, so it's drawn with dashed lines.
 
-To be followed on foot too, tick Follow me on foot. The game doesn't send where you are on foot, but it can print it on its own screen, and StarCut reads it there. Press `~` in the game, type `r_DisplayInfo 2` and press Enter, each time you start it. The game has to be in Borderless Window. With this on, StarCut also draws the ground from up to about 5 km up.
+To be followed on foot too, tick Follow me on foot. The game doesn't send where you are on foot, but it can print it on its own screen, and StarCut System reads it there. Press `~` in the game, type `r_DisplayInfo 2` and press Enter, each time you start it. The game has to be in Borderless Window. With this on, StarCut System also draws the ground from up to about 5 km up.
 
 So far we've only tested the map with pretend flights, and the reading with pictures, not in the game. Please tell us how far out it is.
 
@@ -90,23 +124,27 @@ Voice control is off to start with. Open Settings, then Voice, tick Listen to my
 
 - “Computer, Cockpit” takes you to that tab. So do “Telemetry”, “Map”, “Jobs”, “Upgrades” and “Setup”.
 - In the Cockpit, “change view” goes to the next view. “Spacecraft”, “pilot's view” and “flight path” pick one, “actions” shows your buttons and “map” shows the map.
-- “Computer, set a route from Orison to Lorville” plans it on StarCut's own map. The game doesn't let apps set its marker.
+- “Computer, set a route from Orison to Lorville” plans it on StarCut System's own map. The game doesn't let apps set its marker.
 - “Computer, nearest cave” points you to one, and says how far it is and which way, once it knows where you are.
+- “Computer, turn on hangar tracking” shows [the way in to your hangar](#the-way-in-to-your-hangar).
 - “Computer, landing gear down” presses that button in the game.
+- In a fight, “Computer, full power to shields” presses the game's own key for it. It works for weapons, engines and thrusters too, and so do “more power to” and “less power to”. “Engine management normal” evens it all out again.
+
+While it listens, there's a soft light round the edge of the game: lilac while it waits for you, teal while you speak, and green when it's done. When it only half hears you, it asks “Did you say Telemetry?” and waits for your yes or no. It often misses a whispered “Computer”.
 
 Once you've asked for something in the app, you have about 8 seconds to ask for the next thing without “Computer”. Buttons in the game always need it.
 
-Settings, under Voice, lists everything you can say. Press one to add your own words for it, typed or spoken. If you say them, they can be in any language. A bar there shows that your microphone is working, and Show the words it heard writes out what StarCut made of you.
+Settings, under Voice, lists everything you can say. Press one to add your own words for it, typed or spoken. If you say them, they can be in any language. A bar there shows that your microphone is working, and Show the words it heard writes out what StarCut System made of you.
 
-Moving round the app and routes are new, and so far we've only tested them with computer-made voices. Of 528 ways to ask for a route, 491 were right and none were wrong, and it asked about the rest. Please tell us how it hears you.
+We've used voice in the game ourselves, and tested the routes with computer-made voices. Of 528 ways to ask for a route, 491 were right and none were wrong, and it asked about the rest. Please tell us how it hears you.
 
 ## Your ship and character
 
-The skeleton, spacecraft, car and hover bike are StarCut's own. We drew them from scratch, so nothing in them comes from the game. The one spacecraft stands for every ship, with your ship's real name underneath.
+The skeleton, spacecraft, car and hover bike are StarCut System's own. We drew them from scratch, so nothing in them comes from the game. The one spacecraft stands for every ship, with your ship's real name underneath.
 
 To pick something else, open Settings, then Look. On foot you can have the skeleton, its outline, or rings round your heartbeat. In a ship or a vehicle you can have the shape, the view from your seat, or the path you've taken. The button under the view changes it too. A phone or tablet follows the PC until you pick one on it.
 
-When you drive, the game only tells StarCut which seat you're in. So a land vehicle has no speed, height or damage on the screen, and the car stands still. We worked that out from recordings of an Ursa and a Storm. Nobody has tried a hover bike yet, so please tell us if yours shows the wrong thing.
+When you drive, the game only tells StarCut System which seat you're in. So a land vehicle has no speed, height or damage on the screen, and the car stands still. We worked that out from recordings of an Ursa and a Storm. Nobody has tried a hover bike yet, so please tell us if yours shows the wrong thing.
 
 The real ships, armour and company logos belong to Cloud Imperium, so they aren't in the download, and companies show their initials. For 14 ships you can add the official models yourself. They're free, and Settings, under Look, shows how.
 
@@ -123,18 +161,24 @@ Everyone can read what you post there, so leave out anything private.
 
 StarCut System reads the game's telemetry link, its log and your key bindings, all on your own PC. It doesn't send them to us or anyone else. If you pair a phone or tablet, your PC sends it what the screen shows. Voice control is off until you switch it on. Then your own PC works out the words, and the sound isn't saved or sent anywhere. Lists of ships, guns, jobs and places come from the Star Citizen Wiki and UEX, and the caves from Citizen-Navigator on GitHub. Those requests say nothing about you.
 
-Read my position looks on your clipboard for the line the game copies, and takes nothing else. It only looks when you ask, unless you tick Read it by itself when I type it. When you connect to the game, StarCut looks there for the passphrase too, for two minutes at most.
+The Planet map looks at what you copy while the game is in front, for the line `/showlocation` copies. It forgets anything that isn't a position. To stop it, untick Read it by itself when I type it. When you connect to the game, StarCut System looks there for the passphrase too, for two minutes at most.
 
 Follow me on foot looks at the corner of the game's screen about once a second, and takes where you are and which way you're facing. It's off until you tick it, and the picture isn't saved or sent.
+
+The landing guide looks at the game's window a few times a second while it's on, for your hangar's marker. None of those pictures is saved or sent. Over the game takes one picture of each ship's cockpit, so you can see where you're putting things. It stays on your PC.
+
+Each time you open it, StarCut System asks GitHub once whether there's a newer version. That says nothing about you, and nothing is downloaded until you do it. You can turn it off in Settings, under About.
 
 For a question about your data, or anything you'd rather not post in public, [send us a private message here](../../security/advisories/new). Only we can read it.
 
 ## Good to know
 
 - The link to a phone or tablet isn't encrypted. Use it at home, not on public Wi-Fi.
-- StarCut only draws ground you've already flown over, so keep looking out of the window.
+- StarCut System only draws ground you've already flown over, so keep looking out of the window.
+- If you record or stream with the landing guide on, keep the top right corner of the game free. A panel there hides everything StarCut System draws over the game from your video.
+- From 1.0 on, StarCut System shows an Update button when there's a newer version. 0.9.8 and older can't, so look here now and then if you have one of those.
 - Reputation ranks, route times and fuel are estimates.
-- Menus and most headings come in English, German, French, Spanish and Italian. The rest is in English for now.
+- The whole app comes in English, German, French, Spanish and Italian. What you say to it, and what it says out loud, are in English. No native speaker has read the other four yet, so tell us if something sounds wrong.
 - StarCut System is free, and it stays free.
 
 ## Notice
