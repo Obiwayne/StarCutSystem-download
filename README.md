@@ -4,7 +4,7 @@ A free second screen for Star Citizen, for Windows. Run it on a spare monitor, a
 
 ![The Flight page: StarCut System's own ship climbing in the middle, with its shields and hull as the frame, and speed, height, fuel, weapons, power and every switch around it](pictures/flight.webp)
 
-> **[Download the latest version](../../releases/latest)**. It's 1.0.2 alpha, about 427 MB. To hear about new ones, choose Watch at the top of this page, then Custom, then Releases.
+> **[Download the latest version](../../releases/latest)**. It's 1.0.3 alpha, about 427 MB. To hear about new ones, choose Watch at the top of this page, then Custom, then Releases.
 
 This is an early test version (alpha). Some things will break, and the best help you can give is to tell us which.
 
@@ -151,7 +151,7 @@ It only presses the power keys, only after you've said so, and only while you're
 
 ### How the voice looks
 
-She can show as a hologram while she talks and listens, in the app or over the game. Pick the face, points of light, an orb, a sound wave or a star in Settings, under Voice. In Arrange over the game, right-click her to change it there.
+She can show as a hologram while she talks and listens, in the app or over the game. Pick the face, points of light, an orb, a sound wave or a star in Settings, under Voice. Over the game, each ship's set can have its own: in Arrange over the game, right-click her to pick it.
 
 ## Your ship and character
 
