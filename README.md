@@ -4,7 +4,7 @@ A free second screen for Star Citizen, for Windows. Run it on a spare monitor, a
 
 ![The Flight page: StarCut System's own ship climbing in the middle, with its shields and hull as the frame, and speed, height, fuel, weapons, power and every switch around it](pictures/flight.webp)
 
-> **[Download the latest version](../../releases/latest)**. It's 1.0.1 alpha, about 427 MB. To hear about new ones, choose Watch at the top of this page, then Custom, then Releases.
+> **[Download the latest version](../../releases/latest)**. It's 1.0.2 alpha, about 427 MB. To hear about new ones, choose Watch at the top of this page, then Custom, then Releases.
 
 This is an early test version (alpha). Some things will break, and the best help you can give is to tell us which.
 
@@ -60,7 +60,7 @@ StarCut System can put your readings, a map or the hologram on top of Star Citiz
 
 1. Open Setup, then Over the game, and add what you want.
 2. Choose Arrange over the game and drag things to where you want them. Press Esc to go back to playing.
-3. Right-click a thing to change how solid it is, its colour and how it leans. Lean it, and it looks set in the glass.
+3. Right-click a thing to change how solid it is, its colour and how it leans. Lean it, and it looks set in the glass. To match your ship's own screens, press Pick there and click a colour on them.
 
 Each ship can have its own set, and so can on foot. They change over by themselves as you get in and out. Everything fades while you hold Z to look round, and comes back when you let go. Hide them from recordings and streams keeps them out of your videos.
 
@@ -180,7 +180,7 @@ The Planet map looks at what you copy while the game is in front, for the line `
 
 Follow me on foot looks at the corner of the game's screen about once a second, and takes where you are and which way you're facing. It's off until you tick it, and the picture isn't saved or sent.
 
-The landing guide looks at the game's window a few times a second while it's on, for your hangar's marker. None of those pictures is saved or sent. Over the game takes one picture of each ship's cockpit, so you can see where you're putting things. It stays on your PC.
+The landing guide looks at the game's window a few times a second while it's on, for your hangar's marker. None of those pictures is saved or sent. Nor is the one you pick a colour from. Over the game takes one picture of each ship's cockpit, so you can see where you're putting things. It stays on your PC.
 
 Each time you open it, StarCut System asks GitHub once whether there's a newer version. That says nothing about you, and nothing is downloaded until you do it. You can turn it off in Settings, under About.
 
