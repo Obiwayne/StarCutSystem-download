@@ -4,7 +4,7 @@ A free second screen for Star Citizen, for Windows. Run it on a spare monitor, a
 
 ![The Flight page: StarCut System's own ship climbing in the middle, with its shields and hull as the frame, and speed, height, fuel, weapons, power and every switch around it](pictures/flight.webp)
 
-> **[Download the latest version](../../releases/latest)**. It's 1.0.4 alpha, about 427 MB. To hear about new ones, choose Watch at the top of this page, then Custom, then Releases.
+> **[Download the latest version](../../releases/latest)**. It's 1.0.5 alpha, about 439 MB. To hear about new ones, choose Watch at the top of this page, then Custom, then Releases.
 
 This is an early test version (alpha). Some things will break, and the best help you can give is to tell us which.
 
@@ -15,6 +15,8 @@ This is an early test version (alpha). Some things will break, and the best help
 - Follows you when you get out. On foot you're a skeleton made of light, with your heart beating inside and your oxygen, water and food beside it. In a land vehicle you get a car, and on a hover bike the skeleton rides.
 - Lets you [pick how you're shown](#your-ship-and-character), separately for on foot, in a ship and in a vehicle.
 - Maps Stanton, Pyro and Nyx, and plans a route with each jump and fuel stop.
+- Puts a [hologram cat on your dash](#the-ships-cat), if you'd like company.
+- Teaches you [your first flight](#new-to-star-citizen), if you've never played.
 - Lies over the game, if you want it to. [Put readings, a map or the hologram in your cockpit](#over-the-game), and [follow a path of frames in to your hangar](#the-way-in-to-your-hangar).
 - Draws the ground you fly over on a planet or moon. Mark good spots, and let it [guide you back to them, or to a cave](#map-the-ground).
 - Keeps track of your contracts and reputation, and finds the cargo runs that pay most for your ship.
@@ -53,6 +55,10 @@ This is an early test version (alpha). Some things will break, and the best help
 
 If you'd rather not install anything, take the zip instead. Unzip it and open StarCutSystem.exe.
 
+## New to Star Citizen?
+
+Open Setup, then Learn to fly. It takes you through your first flight one step at a time, in Arena Commander, the game's own practice mode, where nothing can be lost. You fly, land, get out and walk about. Each step shows your own keys, and it sees when you've done it. If you say you're new when you first open StarCut System, it offers you the lesson.
+
 ## Over the game
 
 ![Over the game: a planet map, readings and the hologram leaning in the cockpit, and a path of frames to a hangar inside a line round the glass](pictures/over.webp)
@@ -63,7 +69,21 @@ StarCut System can put your readings, a map or the hologram on top of Star Citiz
 2. Choose Arrange over the game and drag things to where you want them. Press Esc to go back to playing.
 3. Right-click a thing to change how solid it is, its colour and how it leans. Lean it, and it looks set in the glass. To match your ship's own screens, press Pick there and click a colour on them.
 
-Each ship can have its own set, and so can on foot. They change over by themselves as you get in and out. Everything fades while you hold Z to look round, and comes back when you let go. When you look at your ship from outside, it all goes until you're back in the cockpit. Hide them from recordings and streams keeps them out of your videos.
+Each ship can have its own set, and so can on foot. They change over by themselves as you get in and out. Everything fades while you hold Z to look round, and comes back when you let go. When you look at your ship from outside, it all goes until you're back in the cockpit. Hide them from recordings and streams keeps them out of your videos. “Computer, HUD off” fades everything out, and “HUD on” brings it back.
+
+## The ship's cat
+
+![The Ship cat page: a hologram cat sitting between the dots that mark the edge of a ship's dash](pictures/cat.webp)
+
+A hologram cat can keep you company on your dash. It's off until you switch it on.
+
+1. Open Setup, then Over the game, then Ship cat, and tick A cat on my dash.
+2. The Arrow, Gladius, Constellation Taurus, Vulture and Aurora come with the dash marked. In any other ship, press Mark the dash and drag the dots along its edge, so the cat knows where it can stand.
+3. Give it a name. If it's called Mouse, “Mouse down” sends it off the dash and “Mouse” brings it back. With hands free on, you don't need “Computer” first.
+
+It jumps up onto the dash, washes, makes biscuits, hunts dust and naps. It gets low for a quantum jump and holds on in a hard turn. It never takes a click or a key from the game. The sounds are real cats, recorded by Joseph Sardin (bigsoundbank.com).
+
+So far we've only tried it in our own tests, not in the game, so please tell us how yours behaves.
 
 ## The way in to your hangar
 
@@ -194,7 +214,7 @@ For a question about your data, or anything you'd rather not post in public, [se
 - If you record or stream with the landing guide on, keep the top right corner of the game free. A panel there hides everything StarCut System draws over the game from your video.
 - From 1.0 on, StarCut System shows an Update button when there's a newer version. 0.9.8 and older can't, so look here now and then if you have one of those.
 - Reputation ranks, route times and fuel are estimates.
-- The whole app comes in English, German, French, Spanish and Italian. What you say to it, and what it says out loud, are in English. No native speaker has read the other four yet, so tell us if something sounds wrong.
+- The whole app comes in English, German, French, Spanish, Italian, Brazilian Portuguese, Korean and Russian. What you say to it is in English. What it says out loud is in English too, except in Brazilian Portuguese, Korean and Russian, where AI voices from ElevenLabs speak your language. They were recorded beforehand, so nothing is sent anywhere. No native speaker has checked any of the languages yet, so tell us if something sounds wrong.
 - StarCut System is free, and it stays free.
 
 ## Notice
