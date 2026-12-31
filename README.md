@@ -4,7 +4,7 @@ A free second screen for Star Citizen, for Windows. Run it on a spare monitor, a
 
 ![The Flight page: StarCut System's own ship climbing in the middle, with its shields and hull as the frame, and speed, height, fuel, weapons, power and every switch around it](pictures/flight.webp)
 
-> **[Download the latest version](../../releases/latest)**. It's 1.0.3 alpha, about 427 MB. To hear about new ones, choose Watch at the top of this page, then Custom, then Releases.
+> **[Download the latest version](../../releases/latest)**. It's 1.0.4 alpha, about 427 MB. To hear about new ones, choose Watch at the top of this page, then Custom, then Releases.
 
 This is an early test version (alpha). Some things will break, and the best help you can give is to tell us which.
 
@@ -21,6 +21,7 @@ This is an early test version (alpha). Some things will break, and the best help
 - Looks up mining rocks, picks ship parts, guns and missiles, and keeps the shopping list.
 - Puts the buttons and readings you choose on your phone or tablet. [Drag them there from your PC](#phones-and-tablets) and watch the phone change while you do.
 - Listens, if you want it to. Say “Computer, lights off” and it presses that button once, and only if the lights are on. You can also move round the app and [plan a route by voice](#use-it-by-voice).
+- Tells you when there's no air outside, and when your helmet is off. Step out on a planet or moon once, and it remembers whether you can breathe there.
 - Plays sounds of your own for its alerts. In Settings, under Alerts, open Each alert and add an MP3 or a WAV.
 - Takes your ship's colour, if you want it to, and your armour's when you're on foot. It's off until you turn it on in Settings, under Look.
 
@@ -62,7 +63,7 @@ StarCut System can put your readings, a map or the hologram on top of Star Citiz
 2. Choose Arrange over the game and drag things to where you want them. Press Esc to go back to playing.
 3. Right-click a thing to change how solid it is, its colour and how it leans. Lean it, and it looks set in the glass. To match your ship's own screens, press Pick there and click a colour on them.
 
-Each ship can have its own set, and so can on foot. They change over by themselves as you get in and out. Everything fades while you hold Z to look round, and comes back when you let go. Hide them from recordings and streams keeps them out of your videos.
+Each ship can have its own set, and so can on foot. They change over by themselves as you get in and out. Everything fades while you hold Z to look round, and comes back when you let go. When you look at your ship from outside, it all goes until you're back in the cockpit. Hide them from recordings and streams keeps them out of your videos.
 
 ## The way in to your hangar
 
