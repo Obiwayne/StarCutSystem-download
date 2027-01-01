@@ -4,7 +4,7 @@ A free second screen for Star Citizen, for Windows. Run it on a spare monitor, a
 
 ![The Flight page: StarCut System's own ship climbing in the middle, with its shields and hull as the frame, and speed, height, fuel, weapons, power and every switch around it](pictures/flight.webp)
 
-> **[Download the latest version](../../releases/latest)**. It's 1.0.5 alpha, about 439 MB. To hear about new ones, choose Watch at the top of this page, then Custom, then Releases.
+> **[Download the latest version](../../releases/latest)**. It's 1.0.6 alpha, about 439 MB. To hear about new ones, choose Watch at the top of this page, then Custom, then Releases.
 
 This is an early test version (alpha). Some things will break, and the best help you can give is to tell us which.
 
@@ -69,7 +69,7 @@ StarCut System can put your readings, a map or the hologram on top of Star Citiz
 2. Choose Arrange over the game and drag things to where you want them. Press Esc to go back to playing.
 3. Right-click a thing to change how solid it is, its colour and how it leans. Lean it, and it looks set in the glass. To match your ship's own screens, press Pick there and click a colour on them.
 
-Each ship can have its own set, and so can on foot. They change over by themselves as you get in and out. Everything fades while you hold Z to look round, and comes back when you let go. When you look at your ship from outside, it all goes until you're back in the cockpit. Hide them from recordings and streams keeps them out of your videos. “Computer, HUD off” fades everything out, and “HUD on” brings it back.
+Each ship can have its own set, and so can on foot. They change over by themselves as you get in and out. Everything fades while you hold Z to look round, and comes back when you let go. When you look at your ship from outside, it all goes until you're back in the cockpit. Hide them from recordings and streams keeps them out of your videos, but NVIDIA's Desktop capture won't record while it's ticked. “Computer, HUD off” fades everything out, and “HUD on” brings it back.
 
 ## The ship's cat
 
@@ -211,7 +211,8 @@ For a question about your data, or anything you'd rather not post in public, [se
 
 - The link to a phone or tablet isn't encrypted. Use it at home, not on public Wi-Fi.
 - StarCut System only draws ground you've already flown over, so keep looking out of the window.
-- If you record or stream with the landing guide on, keep the top right corner of the game free. A panel there hides everything StarCut System draws over the game from your video.
+- Alerts and everything over the game are in your recordings and streams, unless you hide them. There's a tick for the alerts, one for your sticks and one for what you put over the game. If you record with NVIDIA's Desktop capture, leave all three off. While any of them hides something that's on the screen, it won't start, and a recording that's running stops.
+- With the landing guide or Follow me on foot on, a panel over the top right corner of the game has a piece cut out of it. StarCut System reads the game's numbers there.
 - From 1.0 on, StarCut System shows an Update button when there's a newer version. 0.9.8 and older can't, so look here now and then if you have one of those.
 - Reputation ranks, route times and fuel are estimates.
 - The whole app comes in English, German, French, Spanish, Italian, Brazilian Portuguese, Korean and Russian. What you say to it is in English. What it says out loud is in English too, except in Brazilian Portuguese, Korean and Russian, where AI voices from ElevenLabs speak your language. They were recorded beforehand, so nothing is sent anywhere. No native speaker has checked any of the languages yet, so tell us if something sounds wrong.
