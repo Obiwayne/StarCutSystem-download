@@ -4,7 +4,7 @@ A free second screen for Star Citizen, for Windows. Run it on a spare monitor, a
 
 ![The Flight page: StarCut System's own ship climbing in the middle, with its shields and hull as the frame, and speed, height, fuel, weapons, power and every switch around it](pictures/flight.webp)
 
-> **[Download the latest version](../../releases/latest)**. It's 1.0.6 alpha, about 439 MB. To hear about new ones, choose Watch at the top of this page, then Custom, then Releases.
+> **[Download the latest version](../../releases/latest)**. It's 1.0.7 alpha, about 440 MB. To hear about new ones, choose Watch at the top of this page, then Custom, then Releases.
 
 This is an early test version (alpha). Some things will break, and the best help you can give is to tell us which.
 
@@ -15,7 +15,7 @@ This is an early test version (alpha). Some things will break, and the best help
 - Follows you when you get out. On foot you're a skeleton made of light, with your heart beating inside and your oxygen, water and food beside it. In a land vehicle you get a car, and on a hover bike the skeleton rides.
 - Lets you [pick how you're shown](#your-ship-and-character), separately for on foot, in a ship and in a vehicle.
 - Maps Stanton, Pyro and Nyx, and plans a route with each jump and fuel stop.
-- Puts a [hologram cat on your dash](#the-ships-cat), if you'd like company.
+- Puts a [hologram cat, puppy, cockatiel or hamster on your dash](#ship-pets), if you'd like company.
 - Teaches you [your first flight](#new-to-star-citizen), if you've never played.
 - Lies over the game, if you want it to. [Put readings, a map or the hologram in your cockpit](#over-the-game), and [follow a path of frames in to your hangar](#the-way-in-to-your-hangar).
 - Draws the ground you fly over on a planet or moon. Mark good spots, and let it [guide you back to them, or to a cave](#map-the-ground).
@@ -71,19 +71,28 @@ StarCut System can put your readings, a map or the hologram on top of Star Citiz
 
 Each ship can have its own set, and so can on foot. They change over by themselves as you get in and out. Everything fades while you hold Z to look round, and comes back when you let go. When you look at your ship from outside, it all goes until you're back in the cockpit. Hide them from recordings and streams keeps them out of your videos, but NVIDIA's Desktop capture won't record while it's ticked. “Computer, HUD off” fades everything out, and “HUD on” brings it back.
 
-## The ship's cat
+## Ship pets
 
-![The Ship cat page: a hologram cat sitting between the dots that mark the edge of a ship's dash](pictures/cat.webp)
+![The Ship pet page: a hologram puppy standing between the dots that mark the edge of a ship's dash](pictures/pets.webp)
 
-A hologram cat can keep you company on your dash. It's off until you switch it on.
+A hologram cat, puppy, cockatiel or hamster can keep you company on your dash. It's off until you switch it on.
 
-1. Open Setup, then Over the game, then Ship cat, and tick A cat on my dash.
-2. The Arrow, Gladius, Constellation Taurus, Vulture and Aurora come with the dash marked. In any other ship, press Mark the dash and drag the dots along its edge, so the cat knows where it can stand.
+1. Open Setup, then Over the game, then Ship pet, and tick A pet on my dash. Choose one under Which pet.
+2. The Arrow, Gladius, Constellation Taurus, Vulture and Aurora come with the dash marked. In any other ship, press Mark the dash and drag the dots along its edge, so your pet knows where it can stand.
 3. Give it a name. If it's called Mouse, “Mouse down” sends it off the dash and “Mouse” brings it back. With hands free on, you don't need “Computer” first.
 
-It jumps up onto the dash, washes, makes biscuits, hunts dust and naps. It gets low for a quantum jump and holds on in a hard turn. It never takes a click or a key from the game. The sounds are real cats, recorded by Joseph Sardin (bigsoundbank.com).
+“Computer, puppy on” swaps to the puppy. “Cat on”, “bird on” and “hamster on” work the same way, and “Pet off” puts it away.
 
-So far we've only tried it in our own tests, not in the game, so please tell us how yours behaves.
+- The cat jumps up, washes, makes biscuits, hunts dust and naps.
+- The puppy scrambles up, gives you a paw, begs, chases its tail and howls.
+- The cockatiel flies up, dances, preens and makes a heart with its wings.
+- The hamster climbs up, fills its cheeks, washes its face and digs.
+
+All four get ready for a quantum jump, hold on in a hard turn and float when there's no gravity. The three new ones also notice your guns, a missile on its way, the boost, the landing gear and the power going off. None of them ever takes a click or a key from the game.
+
+Only the cat makes a sound so far. Those are real cats, recorded by Joseph Sardin (bigsoundbank.com).
+
+So far we've only tried the pets in our own tests, not in the game, so please tell us how yours behaves.
 
 ## The way in to your hangar
 
